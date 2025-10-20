@@ -1,1 +1,1 @@
-# biology_with_math_and_computation
+# Biology with Math and Computation
